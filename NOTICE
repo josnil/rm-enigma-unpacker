@@ -1,0 +1,18 @@
+RM Enigma Unpacker
+Copyright 2026 The RM Enigma Unpacker contributors
+
+This product includes software developed as part of the following projects:
+
+1. evbunpack by mos9527 (https://github.com/mos9527/evbunpack)
+   Licensed under the Apache License, Version 2.0.
+   The Enigma Virtual Box TOC structure definitions and layout logic are
+   adapted from this project.
+
+2. aplib by Sandor Nemes (https://github.com/snemes/aplib)
+   Adapted from the original aPLib 1.1.1 C source by Magnus Persson
+   (http://ibsensoftware.com/files/aPLib-1.1.1.zip).
+   The pure-Python aPLib decompression algorithm is adapted from this project.
+
+Enigma Virtual Box is a product of Enigma Software Group / eWorld Computing.
+RPG Maker is a trademark of Gotcha Gotcha Games / Kadokawa Corporation.
+All other trademarks are the property of their respective owners.
