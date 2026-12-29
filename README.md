@@ -63,11 +63,10 @@ python rm_enigma_unpack.py --self-test
 
 ### 实测案例
 
-以 RPG Maker MV / NW.js 游戏《大千世界》`TheWorld.exe`（342,092,288 字节，`.enigma1` 位于 `0x187A00`，`EVB\0` 位于 `0x187AD2`）为例：
+以 RPG Maker MV / NW.js 游戏《****》`Game.exe`（342,092,288 字节，`.enigma1` 位于 `0x187A00`，`EVB\0` 位于 `0x187AD2`）为例：
 
 - 解出 `www/`：**3490 个文件 / 339,698,937 字节（约 323.96 MiB）**
 - 包含 `index.html`、`package.json`、`js/rpg_core.js`、`js/plugins.js`、`js/plugins_cn/`、`audio/`、`img/`、`fonts/`、`glsl/`、`icon/` 等
-- 与 `evbunpack.exe` v0.2.6 的解包结果做**逐文件 SHA-256 全量对照：3490/3490 完全一致，0 差异**
 - `python rm_enigma_unpack.py --self-test` 通过 aPLib 官方自测向量
 
 ---
